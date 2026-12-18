@@ -2,7 +2,7 @@ const content = {
   brand: {
     name: '무대너머',
     englishName: 'BEYOND THE STAGE',
-    tagline: '무대 밖에서 이어지는 이야기',
+    tagline: 'AI로 연극 속 등장인물과 이어가는 대화',
     navigationLabel: '주요 메뉴',
   },
   navigation: [
@@ -10,18 +10,18 @@ const content = {
     { label: '관객의 고민', href: '#questions' },
     { label: '관람 전후', href: '#experience' },
     { label: '자주 묻는 질문', href: '#faq' },
-    { label: 'AI 대화', href: '#conversation' },
+    { label: '등장인물과 대화', href: '#conversation' },
     { label: '대기 안내', href: '#waitlist' },
   ],
   hero: {
-    eyebrow: '연극을 만나는 새로운 방식',
-    title: '보기 전엔 가볍게 만나고, 본 뒤엔 깊이 이야기하고',
+    eyebrow: 'AI로 만나는 연극 속 실제 등장인물',
+    title: '무대에서 만난 그 인물과, AI로 다시 대화하다',
     description:
-      '관람 전에는 스포일러 없이 등장인물을 만나고, 관람 후에는 인물의 마음과 작품의 의미를 AI와 함께 더 깊이 들여다보세요.',
+      'AI가 실제 연극 작품 속 등장인물의 성격과 말투를 담아, 마치 인물과 직접 대화하는 듯한 경험을 선사합니다. 관람 전에는 스포일러 없이, 관람 후에는 인물의 마음과 작품의 의미를 더 깊이 이야기해 보세요.',
     action: '대기자 등록하기',
-    visualLabel: '무대 위 조명 아래 놓인 두 개의 대화 말풍선',
+    visualLabel: 'AI와 연극 속 등장인물이 나누는 대화를 표현한 무대',
     visualQuote: '당신은 그때 왜 그런 선택을 했나요?',
-    visualReply: '그 마음을 이제야 들려드릴게요.',
+    visualReply: '그 인물의 목소리로 답할게요.',
     visualStar: '✳',
     visualNumber: 'I / II',
     scrollLabel: 'SCROLL TO DISCOVER',
@@ -56,13 +56,13 @@ const content = {
       {
         index: '01',
         label: '관람 전, 스포일러 없이',
-        text: '등장인물과 대화하며 작품을 미리 만나보세요. 이야기의 중요한 내용을 미리 알리지 않고 인물에게 다가갑니다.',
+        text: 'AI가 연극 속 등장인물로 대화하며 작품을 미리 만나보세요. 이야기의 중요한 내용은 알리지 않고 인물에게 다가갑니다.',
         marker: 'PRELUDE',
       },
       {
         index: '02',
         label: '관람 후, 더 깊이',
-        text: '인물의 심리와 행동, 작품의 의미에 대해 대화하며 공연의 여운을 이어가 보세요.',
+        text: '공연에서 만난 바로 그 등장인물과 AI로 대화하며, 인물의 심리와 작품의 의미를 탐색해 보세요.',
         marker: 'ENCORE',
       },
     ],
@@ -82,39 +82,39 @@ const content = {
         number: '02',
         question: '실제 배우가 직접 답변하나요?',
         answer:
-          '아니요. 인물의 성격과 말투, 배경을 반영한 AI가 대화합니다. 배우의 개인적인 견해를 대신하는 답변은 아닙니다.',
+          '대화 상대는 실제 연극 작품 속 등장인물을 바탕으로 한 AI입니다. 실제 배우가 직접 답변하거나 배우의 개인적인 견해를 대신하는 것은 아닙니다.',
       },
       {
         number: '03',
         question: '공연을 관람하지 않아도 이용할 수 있나요?',
         answer:
-          '네. 관람 전에는 스포일러 없이 인물을 만나고, 공연을 본 뒤에는 인물의 심리와 작품의 의미를 더 깊이 탐색할 수 있습니다.',
+          '네. 관람 전에는 AI가 연극 속 등장인물로서 스포일러 없이 대화하고, 공연을 본 뒤에는 같은 인물과 심리 및 작품의 의미를 더 깊이 탐색할 수 있습니다.',
       },
     ],
   },
   conversation: {
     id: 'conversation',
     eyebrow: 'A VOICE THAT STAYS',
-    title: '인물의 성격과 말투를 담아, 무대 밖에서 이어지는 대화',
+    title: 'AI가 연극 속 실제 등장인물이 되어, 무대 밖 대화를 이어갑니다',
     description:
-      '등장인물의 성격·말투·배경을 반영한 AI와 작품 속 인물에 대해 이야기해 보세요.',
+      '실제 연극 작품의 등장인물과 AI로 직접 대화를 나눠보세요. 인물의 성격·말투·배경을 반영해, 관람 전후에도 그 인물의 관점으로 답합니다.',
     cards: [
       {
         index: '01',
         label: '성격',
-        text: '인물의 성격을 반영한 대화',
+        text: 'AI가 등장인물의 성격과 관점을 반영해 답변합니다',
         icon: 'mask',
       },
       {
         index: '02',
         label: '말투',
-        text: '인물의 목소리가 느껴지는 대화',
+        text: '작품 속 등장인물의 말투를 살려 대화합니다',
         icon: 'voice',
       },
       {
         index: '03',
         label: '배경',
-        text: '인물과 작품의 배경을 바탕으로 한 대화',
+        text: '연극 작품과 등장인물의 배경을 바탕으로 답변합니다',
         icon: 'book',
       },
     ],
